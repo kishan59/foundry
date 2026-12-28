@@ -1,3 +1,24 @@
-repomix-output.xml
-
+# Dependencies
 node_modules/
+
+# Build outputs & caches
+dist/
+dist-ssr/
+.vite/
+.wrangler/
+*.tsbuildinfo
+
+# Local secrets & environment files (Doc 03 §10.9)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Local tooling & OS files
+repomix-output.*
+*.local
+.DS_Store
+Thumbs.db
